@@ -36,7 +36,10 @@ Number guessing game, A game with possible chances of winning is almost uncertai
 The current version is `v1.1.2`.
 The previous versions aren't mentioned since they were removed even before adding to [_Github_][repo]
 
-* _**Added**_ - All the basic game functionality.
+* _**Added**_
+  * All the basic game functionality.  
+
+  * Help button: to enable the player to know how to play the game.
 
 <!-- External links references -->
 [repo]: https://github.com/chandran-2003-ram/Metis "Github"
