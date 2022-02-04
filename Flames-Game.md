@@ -4,7 +4,7 @@
 
 * [About the game](#About-the-game)  
 
-* [How to play the game](#How-to-play-the-game(v1.0.0))  
+* [How to play the game](#How-to-play-the-game)  
 
 * [Change log](#Changelog)
 
@@ -25,7 +25,9 @@ This game does not accurately predict whether or not an individual is right for 
 
 ---
 
-## How to play the game(v1.0.0)
+## How to play the game
+
+> Guide to version - `v1.0.0`
 
 * First, Type a partner name and click the `Enter` button.  
 
