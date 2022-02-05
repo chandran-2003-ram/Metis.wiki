@@ -18,6 +18,8 @@ Number guessing game, A game with possible chances of winning is almost uncertai
 
 ## How to play the game
 
+> Guide to version - [`v1.1.2`][v1.1.2]
+
 * First, Type a  range(e.g. 2-5) and press the `Range` button.  
 
 * Then, Type the guess number and press the `Guess` button. But be cautious since there is a limited number of chances to guess the number.  
@@ -32,7 +34,8 @@ Number guessing game, A game with possible chances of winning is almost uncertai
 
 **2022-02-03**
 
-> _**Note:**_  
+> Version: [`v1.1.2`][v1.1.2]  
+_**Note:**_  
 The current version is `v1.1.2`.
 The previous versions aren't mentioned since they were removed even before adding to [_Github_][repo]
 
@@ -43,3 +46,4 @@ The previous versions aren't mentioned since they were removed even before addin
 
 <!-- External links references -->
 [repo]: https://github.com/chandran-2003-ram/Metis "Github"
+[v1.1.2]: https://github.com/chandran-2003-ram/Metis/commit/289d0951945527db67bd69d9b1df56a4e2cc553f "added Number guessing(v1.1.2)"
